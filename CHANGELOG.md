@@ -1,3 +1,10 @@
+## [1.30.23](https://github.com/webex/component-adapter-interfaces/compare/v1.30.22...v1.30.23) (2026-12-06)
+
+
+### Bug Fixes
+
+* **release:** publish adapter interfaces with npm trusted publishing ([bd9ec68](https://github.com/webex/component-adapter-interfaces/commit/bd9ec68e4b8e12d462c5c47b22e4cc73d91f80be))
+
 ## [1.30.22](https://github.com/webex/component-adapter-interfaces/compare/v1.30.21...v1.30.22) (2026-11-13)
 
 
